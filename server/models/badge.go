@@ -6,7 +6,8 @@ var Badges = map[int]string{
 	2: "September 2026 Hidden Theme",
 	3: "October 2026 Hidden Theme",
 	4: "November 2026 Hidden Theme",
-	5: "TBD",
+	5: "December 2026 Hidden Theme",
+	6: "TBD",
 }
 
 var BadgeIcons = map[int]string{
@@ -15,7 +16,8 @@ var BadgeIcons = map[int]string{
 	2: `💽`,
 	3: `🍂`,
 	4: `⛓️‍💥`,
-	5: `❓`,
+	5: `🗓️`,
+	6: `❓`,
 }
 
 func (player *Player) AssignBadge(badgeIndex int) {
